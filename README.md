@@ -1,10 +1,9 @@
-- 👋 Hi, I’m @mahdiDehghanii
-- 👀 I’m interested in data science
-- 🌱 I’m currently learning machine learning
-- 💞️ I’m looking to collaborate on data analysis group
-- 📫 How to reach me mohammadmahdi.d.mmd@gmail.com
+# Hi, I'm Mohammadmahdi Dehghani
 
-<!---
-mahdiDehghanii/mahdiDehghanii is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I'm a master's student in Quality and Reliability Engineering, interested in process mining, process improvement and automation.
+
+- **Process mining:** Python, PM4Py, Celonis Foundations
+- **Process modelling and automation:** BPMN 2.0, SAP Signavio, Power Automate
+- **Data:** pandas, NumPy, Matplotlib, SQL basics, machine learning basics
+
+Contact: mohammadmahdi.d.mmd@gmail.com
